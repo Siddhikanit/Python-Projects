@@ -1,0 +1,15 @@
+    logic to build calculator with python programming
+
+
+1. declare variables
+   3 variables
+   1st for num 1
+   2nd for num 2
+   3rd for operator   (we will compare numbers using this variable)
+2. write if statements 
+   - for addition (+)
+   - for subtraction(-)
+   - for multiplication(*)
+   - for divide (%)
+   - for modulus (|)
+3. print   
